@@ -52,6 +52,11 @@ sub new {
             if defined $args{$_};
     }
 
+    if ($args{child_init}) {
+        $args{child_init} = eval $args{child_init} unless ref($args{child_init});
+        die "child_init is defined but not a code block" if ref($args{child_init}) ne 'CODE';
+    }
+
     if ($args{child_exit}) {
         $args{child_exit} = eval $args{child_exit} unless ref($args{child_exit});
         die "child_exit is defined but not a code block" if ref($args{child_exit}) ne 'CODE';
@@ -65,6 +70,7 @@ sub new {
         port                 => $args{port} || 8080,
         timeout              => $args{timeout} || 300,
         max_workers          => $max_workers,
+        child_init           => $args{child_init} || sub {},
         child_exit           => $args{child_exit} || sub {},
         min_reqs_per_child   => (
             defined $args{min_reqs_per_child}
@@ -146,6 +152,9 @@ sub run {
                 $self->{term_received}++;
             };
             local $SIG{PIPE} = 'IGNORE';
+
+            $self->{child_init}->($self, $app);
+
         PROC_LOOP:
             while ( $proc_req_count < $max_reqs_per_child) {
                 if ( $self->{term_received} ) {
