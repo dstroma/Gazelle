@@ -1,4 +1,4 @@
-package Plack::Handler::Gazelle;
+package Plack::Handler::GazelleMod;
 
 use 5.008001;
 use strict;
@@ -12,7 +12,7 @@ use Parallel::Prefork;
 use Server::Starter ();
 use Guard;
 
-our $VERSION = "0.49";
+our $VERSION = "0.50";
 
 use XSLoader;
 XSLoader::load(__PACKAGE__, $VERSION);

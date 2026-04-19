@@ -5,7 +5,7 @@ use Test::More;
 use t::TestUtils;
 
 $Plack::Test::Impl = 'Server';
-$ENV{PLACK_SERVER} = 'Gazelle';
+$ENV{PLACK_SERVER} = 'GazelleMod';
 
 test_psgi
     app => sub {

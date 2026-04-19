@@ -1,7 +1,7 @@
 {
    "abstract" : "a Preforked Plack Handler for performance freaks",
    "author" : [
-      "Masahiro Nagano <kazeburo@gmail.com>"
+      "Dondi Michael Stroma <dstroma@gmail.com>"
    ],
    "dynamic_config" : 0,
    "generated_by" : "Minilla/v3.1.26, CPAN::Meta::Converter version 2.150010",
@@ -12,7 +12,7 @@
       "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
       "version" : 2
    },
-   "name" : "Gazelle",
+   "name" : "GazelleMod",
    "no_index" : {
       "directory" : [
          "t",
@@ -74,8 +74,8 @@
          "web" : "https://github.com/dstroma/Gazelle"
       }
    },
-   "version" : "0.49",
-   "x_authority" : "cpan:KAZEBURO",
+   "version" : "0.50",
+   "x_authority" : "cpan:DSTROMA",
    "x_contributors" : [
       "Alex Hunsaker <badalex@gmail.com>",
       "Aristotle Pagaltzis <pagaltzis@gmx.de>",
@@ -84,6 +84,7 @@
       "Graham Knop <haarg@haarg.org>",
       "Ichinose Shogo <shogo82148@gmail.com>",
       "Mark Ellis <mark.ellis@cartridgesave.co.uk>",
+      "Masahiro Nagano <kazeburo@gmail.com>",
       "Shlomi Fish <shlomif@shlomifish.org>",
       "Syohei YOSHIDA <syohex@gmail.com>",
       "bayashi <bayashi@cpan.org>",

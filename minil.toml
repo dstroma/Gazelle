@@ -1,6 +1,6 @@
-name = "Gazelle"
+name = "GazelleMod"
 # badges = ["travis"]
-authority="cpan:KAZEBURO"
+authority="cpan:DSTROMA"
 module_maker="ModuleBuild"
 
 [build]

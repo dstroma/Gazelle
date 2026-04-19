@@ -49,8 +49,8 @@ my %args = (
         'Test::TCP' => '2',
     },
 
-    name            => 'Gazelle',
-    module_name     => 'Gazelle',
+    name            => 'GazelleMod',
+    module_name     => 'GazelleMod',
     allow_pureperl => 0,
 
     script_files => [glob('script/*'), glob('bin/*')],
